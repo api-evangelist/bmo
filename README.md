@@ -77,7 +77,6 @@ Everything profiled for BMO is published on APIs.io rather than in this reposito
 - [BMO Account Information API](https://apis.io/apis/bmo/bmo-account-information-api/) — Query all information for a set of accounts provided in the payload
 - [BMO Account Transactions API](https://apis.io/apis/bmo/bmo-account-transactions-api/) — Search for account transactions
 - [BMO Account Transaction Images API](https://apis.io/apis/bmo/bmo-accounttransactionimages-api/) — The AccountTransactionImages API from BMO — 3 operation(s) for accounttransactionimages.
-- [BMO Get Payment Status API](https://apis.io/apis/bmo/bmo-getpaymentstatus-api/) — Receive payment inquiry request in CAMT.005 ISO from BMO Canada Partners/Customers and send payment status as response in PAIN.002 ISO.
 - [BMO Obtain Payment Status API](https://apis.io/apis/bmo/bmo-obtain-payment-status-api/) — Payment List which receives CAMT.005 ISO request as input and return PAIN.002 ISO as response.
 - [BMO Obtain Service Agreement List API](https://apis.io/apis/bmo/bmo-obtain-service-agreement-list-api/) — Service agreement search which receives CustomerEntityId (proprietary) as input and return CustomerAgreementInfoReport (proprietary) as response
 - [BMO Payment Status Update API](https://apis.io/apis/bmo/bmo-paymentstatusupdate-api/) — The PaymentStatusUpdate API from BMO — 1 operation(s) for paymentstatusupdate.
@@ -85,7 +84,6 @@ Everything profiled for BMO is published on APIs.io rather than in this reposito
 - [BMO Send Payment Credit API](https://apis.io/apis/bmo/bmo-send-payment-credit-api/) — Payment credit initiation which receives PAIN.001 ISO request as input and return PAIN.002 ISO as response
 - [BMO Send Payment Debit API](https://apis.io/apis/bmo/bmo-send-payment-debit-api/) — Payment credit initiation which receives PAIN.008 ISO request as input and return PAIN.002 ISO as response
 - [BMO Send Fedwire Drawdown Payment API](https://apis.io/apis/bmo/bmo-sendfedwiredrawdownpayment-api/) — Receive Fedwire Drawdown request in PAIN.013 ISO from BMO Bank NA Partners/Customers to initiate payment request and send acknowledgement as response in…
-- [BMO Send Payment API](https://apis.io/apis/bmo/bmo-sendpayment-api/) — Receive wire payment request in PAIN.001 ISO from BMO Canada partners/customers to initiate wire payment and send acknowledgement as response in PAIN.002 ISO.
 - [BMO TPP EMT Creditor Payment Activation Request API](https://apis.io/apis/bmo/bmo-tpp-emtcreditorpaymentactivationrequest-api/) — Request for Payment initiation
 - [BMO TPP EMT Customer Cancel Transfer Initiation API](https://apis.io/apis/bmo/bmo-tpp-emtcustomercanceltransferinitiation-api/) — Cancel Payment
 - [BMO TPP EMT Customer Credit Transfer Initiation API](https://apis.io/apis/bmo/bmo-tpp-emtcustomercredittransferinitiation-api/) — Send Payment
@@ -94,9 +92,11 @@ Everything profiled for BMO is published on APIs.io rather than in this reposito
 - [BMO TPP EMT Recipient Payment Options API](https://apis.io/apis/bmo/bmo-tpp-emtrecipientpaymentoptions-api/) — Retrieve payment options
 - [BMO Tpp ACH Arrangement Company API](https://apis.io/apis/bmo/bmo-tppacharrangementcompany-api/) — The TppACHArrangementCompany API from BMO — 1 operation(s) for tppacharrangementcompany.
 - [BMO Account Validation API](https://apis.io/apis/bmo/bmo-account-validation-api/) — The Account Validation API from BMO — 1 operation(s) for account validation.
+- [BMO Get Payment Status API](https://apis.io/apis/bmo/bmo-getpaymentstatus-api/) — Receive payment inquiry request in CAMT.005 ISO from BMO Canada Partners/Customers and send payment status as response in PAIN.002 ISO.
 - [BMO OAuth 2.0 API](https://apis.io/apis/bmo/bmo-oauth-2-0-api/) — The OAuth 2.0 API from BMO — 2 operation(s) for oauth 2.0.
 - [BMO Payment Initiation API](https://apis.io/apis/bmo/bmo-payment-initiation-api/) — This is a tag for Payment Initiation - send Payments. receive PAIN001/PAIN008 (Debit/Credit) ISO request as input and return PAIN002 ISO as response after…
 - [BMO Payment Status API](https://apis.io/apis/bmo/bmo-payment-status-api/) — This is a tag for PaymentStatus which enquiry sends CAMT005 ISO JSON Request standard messages and enquires and responds back with PAIN002 message structure…
+- [BMO Send Payment API](https://apis.io/apis/bmo/bmo-sendpayment-api/) — Receive wire payment request in PAIN.001 ISO from BMO Canada partners/customers to initiate wire payment and send acknowledgement as response in PAIN.002 ISO.
 
 ### Published properties
 
@@ -112,7 +112,42 @@ Event-driven and webhook contracts.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Bmo Agentic Access](https://apis.io/agentic-access/bmo/bmo-agentic-access/)
+- [BMO Agentic Access](https://apis.io/agentic-access/bmo/bmo-agentic-access/)
+
+#### JSON Schema (24)
+
+The data models the API reads and writes.
+
+- [Accounts](https://apis.io/schemas/bmo/bmo-accounts/)
+- [cancelPaymentRequestBody](https://apis.io/schemas/bmo/bmo-cancel-payment-request-body/)
+- [CreditorPaymentActivationRequest](https://apis.io/schemas/bmo/bmo-creditor-payment-activation-request/)
+- [CustomerCreditTransferInitiationRequest](https://apis.io/schemas/bmo/bmo-customer-credit-transfer-initiation-request/)
+- [GetAccount](https://apis.io/schemas/bmo/bmo-get-account/)
+- [Accounts Entity](https://apis.io/schemas/bmo/bmo-get-accounts/)
+- [getPayOptionsRequestBody](https://apis.io/schemas/bmo/bmo-get-pay-options-request-body/)
+- [getTransactionImageSuccessResult](https://apis.io/schemas/bmo/bmo-get-transaction-image-success-result/)
+- [GetTransactionRequest](https://apis.io/schemas/bmo/bmo-get-transaction-request/)
+- [GPSRequestBody](https://apis.io/schemas/bmo/bmo-gpsrequest-body/)
+- [PaymentStatusUpdateRequest](https://apis.io/schemas/bmo/bmo-payment-status-update-request/)
+- [RequestPayload](https://apis.io/schemas/bmo/bmo-request-payload/)
+- [ResponsePayload](https://apis.io/schemas/bmo/bmo-response-payload/)
+- [RetrieveClientKeyRequest](https://apis.io/schemas/bmo/bmo-retrieve-client-key-request/)
+- [RetrieveClientKeyResponse](https://apis.io/schemas/bmo/bmo-retrieve-client-key-response/)
+- [RFPRequestBody](https://apis.io/schemas/bmo/bmo-rfprequest-body/)
+- [searchTransactionImageSuccessResult](https://apis.io/schemas/bmo/bmo-search-transaction-image-success-result/)
+- [searchTransactionImagesRequest](https://apis.io/schemas/bmo/bmo-search-transaction-images-request/)
+- [SECURE](https://apis.io/schemas/bmo/bmo-secure/)
+- [SPRequestBody](https://apis.io/schemas/bmo/bmo-sprequest-body/)
+- [Token](https://apis.io/schemas/bmo/bmo-token/)
+- [Transactions Entity](https://apis.io/schemas/bmo/bmo-transactions/)
+- [ValidateAccountsRequest](https://apis.io/schemas/bmo/bmo-validate-accounts-request/)
+- [ValidateAccountsResponse](https://apis.io/schemas/bmo/bmo-validate-accounts-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Bmo Context](https://apis.io/jsonld/bmo/bmo-context/)
 
 #### Collections (11)
 
@@ -134,30 +169,36 @@ Postman and Open Collection request collections.
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Bmo Account Information Overlay](https://apis.io/overlays/bmo/bmo-account-information-overlay/)
-- [Bmo Account Validation Overlay](https://apis.io/overlays/bmo/bmo-account-validation-overlay/)
-- [Bmo Ach Payments Overlay](https://apis.io/overlays/bmo/bmo-ach-payments-overlay/)
-- [Bmo Authorize Token Overlay](https://apis.io/overlays/bmo/bmo-authorize-token-overlay/)
-- [Bmo Client Data Encryption Key Overlay](https://apis.io/overlays/bmo/bmo-client-data-encryption-key-overlay/)
-- [Bmo Eft Payments Overlay](https://apis.io/overlays/bmo/bmo-eft-payments-overlay/)
-- [Bmo Image Retrieval Overlay](https://apis.io/overlays/bmo/bmo-image-retrieval-overlay/)
-- [Bmo Interac Instant Payments Overlay](https://apis.io/overlays/bmo/bmo-interac-instant-payments-overlay/)
-- [Bmo Push Notification Overlay](https://apis.io/overlays/bmo/bmo-push-notification-overlay/)
-- [Bmo Wire Payments Ca Overlay](https://apis.io/overlays/bmo/bmo-wire-payments-ca-overlay/)
-- [Bmo Wire Payments Us Overlay](https://apis.io/overlays/bmo/bmo-wire-payments-us-overlay/)
+- [BMO Account Information Overlay](https://apis.io/overlays/bmo/bmo-account-information-overlay/)
+- [BMO Account Validation Overlay](https://apis.io/overlays/bmo/bmo-account-validation-overlay/)
+- [BMO Ach Payments Overlay](https://apis.io/overlays/bmo/bmo-ach-payments-overlay/)
+- [BMO Authorize Token Overlay](https://apis.io/overlays/bmo/bmo-authorize-token-overlay/)
+- [BMO Client Data Encryption Key Overlay](https://apis.io/overlays/bmo/bmo-client-data-encryption-key-overlay/)
+- [BMO Eft Payments Overlay](https://apis.io/overlays/bmo/bmo-eft-payments-overlay/)
+- [BMO Image Retrieval Overlay](https://apis.io/overlays/bmo/bmo-image-retrieval-overlay/)
+- [BMO Interac Instant Payments Overlay](https://apis.io/overlays/bmo/bmo-interac-instant-payments-overlay/)
+- [BMO Push Notification Overlay](https://apis.io/overlays/bmo/bmo-push-notification-overlay/)
+- [BMO Wire Payments Ca Overlay](https://apis.io/overlays/bmo/bmo-wire-payments-ca-overlay/)
+- [BMO Wire Payments Us Overlay](https://apis.io/overlays/bmo/bmo-wire-payments-us-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [BMO API Rules](https://apis.io/rules/bmo/bmo-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Bmo Authentication](https://apis.io/security/bmo/bmo-authentication/)
-- [Bmo Domain Security](https://apis.io/security/bmo/bmo-domain-security/)
+- [BMO Authentication](https://apis.io/security/bmo/bmo-authentication/)
+- [BMO Domain Security](https://apis.io/security/bmo/bmo-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Bmo Scopes](https://apis.io/scopes/bmo/bmo-scopes/)
+- [BMO Scopes](https://apis.io/scopes/bmo/bmo-scopes/)
 
 ## Where to find this API
 
@@ -173,18 +214,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 42.2** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 42.1** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 78.6 |
-| Contract quality | 57.2 |
-| Contract governance | 4.5 |
-| Operational transparency | 7.9 |
+| Contract quality | 57.5 |
+| Contract governance | 18.2 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 54.2 |
-| Access clarity | 23.7 |
+| Access clarity | 19.1 |
 
-**Agent readiness 30.7** — agent-ready
+**Agent readiness 30.1** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -197,7 +238,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | — |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -209,8 +250,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 44.1** — Banking & Open Finance
+**Regulatory alignment 39.4** — Banking & Open Finance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/bmo/](https://apis.io/providers/bmo/).
 
